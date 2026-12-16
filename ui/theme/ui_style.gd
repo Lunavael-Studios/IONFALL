@@ -9,19 +9,19 @@ extends Node
 ## "HudPanel".
 
 # --- Palette ---
-const BG := Color("070b12")
-const PANEL := Color(0.04, 0.07, 0.11, 0.9)
-const PANEL_LIGHT := Color(0.08, 0.12, 0.18, 0.92)
-const LINE := Color(0.31, 0.89, 1.0, 0.22)
-const ACCENT := Color("4fe3ff")
-const ACCENT_DEEP := Color("1b8fb0")
-const WARN := Color("ff9a3c")
-const DANGER := Color("ff4d5e")
-const GOOD := Color("5cf2a0")
-const TEXT := Color("e6f1fa")
-const TEXT_DIM := Color("8aa0b4")
-const SHIELD := Color("4fe3ff")
-const HEALTH := Color("f2f6fa")
+const BG := Color("090b0b")
+const PANEL := Color(0.055, 0.07, 0.065, 0.94)
+const PANEL_LIGHT := Color(0.105, 0.12, 0.095, 0.96)
+const LINE := Color(0.82, 0.78, 0.62, 0.24)
+const ACCENT := Color("e33b2f")
+const ACCENT_DEEP := Color("8e241e")
+const WARN := Color("d6a33a")
+const DANGER := Color("ff5548")
+const GOOD := Color("a4b36a")
+const TEXT := Color("f1eee5")
+const TEXT_DIM := Color("a2a69a")
+const SHIELD := Color("d6a33a")
+const HEALTH := Color("f1eee5")
 
 const SKEW := 0.18  ## parallelogram slant of buttons and tabs
 
